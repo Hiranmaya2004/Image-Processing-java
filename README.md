@@ -1,4 +1,4 @@
-# imageProcessingJava
+# Image Processing Java
 
 A Java-based image processing project focused on implementing various image transformation and processing algorithms with an emphasis on performance and extensibility.
 
